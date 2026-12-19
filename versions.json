@@ -4,6 +4,7 @@
       "version": "v1.1",
       "release-date": "2026-12-17",
       "changelog": "First version of WrenchLauncher with java fix, update app tab, and less launching time for WrenchLauncher."
+      "link" : "https://github.com/andrewromany397/WrenchLauncher/releases/download/WrenchLauncher/WrenchLauncher.v1.0.zip"
     }
   }
 }
