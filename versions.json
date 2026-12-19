@@ -1,9 +1,4 @@
 {
   "versions" : {
-    "v1.1" : {
-      "version": "v1.1",
-      "release-date": "2026-12-17",
-      "changelog": "First version of WrenchLauncher with java fix, update app tab, and less launching time for WrenchLauncher."
-    }
-  }
+    "h1" : "WHAT"
 }
